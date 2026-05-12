@@ -1,0 +1,13 @@
+{
+  "name": "tg-news-plugin",
+  "version": "0.1.0",
+  "description": "Telegram tech news reader with Claude-powered personal relevance scoring",
+  "skills": [
+    {"name": "tg-news-fetch",  "path": "skills/tg-news-fetch/SKILL.md"},
+    {"name": "tg-news-review", "path": "skills/tg-news-review/SKILL.md"},
+    {"name": "tg-news-status", "path": "skills/tg-news-status/SKILL.md"}
+  ],
+  "hooks": "hooks/hooks.json",
+  "tools_dir": "tools/",
+  "requires_mcp": "telerag"
+}

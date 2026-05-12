@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+tools/tg_news.db
+preferences.toml
+.env
